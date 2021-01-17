@@ -1,5 +1,5 @@
 # Table of Contents:
-   ### 1. [Growth in databases and their usage](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Growth-in-Databases-and-Their-Usage) - Dixon Pietz
+   ### 1. [Growth in databases and their usage](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Growth-in-Databases-and-Their-Usage)
    ### 2. [Security methods]
    ### 3. [The responsibility of Vendors Businesses, and Consumers]
    ### 4. [Legal Breakdown of Breaches and Responsibilities]
