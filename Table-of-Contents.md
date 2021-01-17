@@ -6,3 +6,5 @@
    ### 5. Types of Data Breaches
   ###  6. (https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Accountability-in-Data-Breaches#accountability-in-data-breaches)Accountability in Data Breaches- Wayne Journee
 
+[qq](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Accountability-in-Data-Breaches#accountability-in-data-breaches)
+
