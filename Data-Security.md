@@ -6,5 +6,3 @@ Table of Contents:
     5. Types of Data Breaches
     6. Accountability in Data Breaches- Wayne Journee
 
-2:18
-
