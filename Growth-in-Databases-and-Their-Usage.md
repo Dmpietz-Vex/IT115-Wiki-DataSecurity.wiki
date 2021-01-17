@@ -1,0 +1,1 @@
+[Table of Contents](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Table-of-Contents)
