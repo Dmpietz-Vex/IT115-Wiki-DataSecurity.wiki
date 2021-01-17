@@ -5,6 +5,6 @@
    ### 4. [Legal Breakdown of Breaches and Responsibilities]
    ### 5. [Types of Data Breaches] - Haidar Aliwi
    ### 6. [Accountability in Data Breaches](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Accountability-in-Data-Breaches#accountability-in-data-breaches)- Wayne Journee
-
+   ### 7. [Resource Links](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Resource-Links)
 
 
