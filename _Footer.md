@@ -1,0 +1,1 @@
+https://www.cpomagazine.com/data-privacy/structured-privacy-management-accountability-getting-started/
