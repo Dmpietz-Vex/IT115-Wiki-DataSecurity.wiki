@@ -14,3 +14,5 @@ The following will detail the history of online data and factors in storage, bre
 https://www.statista.com/statistics/617136/digital-population-worldwide/
 
 https://www.mentalfloss.com/article/84790/11-ways-your-online-data-being-used-right-now
+
+[Table of Contents](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Table-of-Contents)
