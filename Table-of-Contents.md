@@ -3,7 +3,7 @@
    ### 2. [Security methods]
    ### 3. [The responsibility of Vendors Businesses, and Consumers]
    ### 4. [Legal Breakdown of Breaches and Responsibilities]
-   ### 5. [Types of Data Breaches] - Haidar Aliwi
+   ### 5.[Types of Data Breaches](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/5.Types-of-Data-Breaches) - Haidar Aliwi
    ### 6. [Accountability in Data Breaches](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/6.-Accountability-in-Data-Breaches)- Wayne Journee
    ### 7. [Resource Links](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Resource-Links)
 
