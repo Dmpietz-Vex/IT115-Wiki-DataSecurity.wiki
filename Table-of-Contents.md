@@ -1,7 +1,7 @@
 # Table of Contents:
    ### 1. [Growth in databases and their usage](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Growth-in-Databases-and-Their-Usage)
    ### 2. [Security methods](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/2.-Security-methods) - Eva Dunn
-   ### 3. [https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/3.-The-responsibility-of-Vendors-Businesses,-and-Consumers] - Abdiweli Abdi
+   ### 3. [The responsibility of vendors businesses and consumers](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/3.-The-responsibility-of-Vendors-Businesses,-and-Consumers) - Abdiweli Abdi
    ### 4. [Legal Breakdown of Breaches and Responsibilities]
    ### 5.[Types of Data Breaches](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/5.Types-of-Data-Breaches) - Haidar Aliwi
    ### 6. [Accountability in Data Breaches](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/6.-Accountability-in-Data-Breaches)- Wayne Journee
