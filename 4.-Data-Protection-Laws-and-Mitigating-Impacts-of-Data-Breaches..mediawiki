@@ -1,4 +1,4 @@
-= Data Protection Laws and Mitigating Impacts of Data Breaches. =
+= Data Protection Laws and Mitigating Impacts of Data Breaches =
 
 '''Denny Youngren'''
 
