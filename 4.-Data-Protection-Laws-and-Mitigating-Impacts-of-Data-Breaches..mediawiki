@@ -1,0 +1,49 @@
+= Data Protection Laws and Mitigating Impacts of Data Breaches. =
+
+'''Denny Youngren'''
+
+In this era of unprecedented data economy and cybersecurity threat, it’s helpful to understand the legislation in place to protect you from unlawful processing of your private information. Understanding personal rights and legal recourses can help lessen the impact of potential data breaches and insulate against future occurrences.
+
+== Data Protection Legislation ==
+
+==== US Privacy Act of 1974 ====
+Addendum to Federal Trade Commission Act (FTCA) that broadly empowers the U.S. Federal Trade Commission to bring enforcement actions to protect consumers against unfair or deceptive practices and to enforce federal privacy and data protection regulations. [https://www.ftc.gov/system/files/documents/federal_register_notices/2018/05/p072104_-_data_breach_routine_use_sorn_-_pub_frn.pdf [1]]
+
+==== General Data Protection Regulation (GDPR) ====
+A regulation in EU law on data protection and privacy in the European Union (EU). It also addresses the transfer of personal data outside the EU. The GDPR's primary aim is to give individuals control over their personal data and to simplify the regulatory environment for international business by unifying the regulation within the EU. [https://gdpr-info.eu/ [2]]
+
+==== California Consumer Privacy Act (CCPA) ====
+Enumerates personal data rights surrounding collection and processing of personal data much the same way the GDPR does. 2018 state statute intended to enhance privacy rights and consumer protection for residents of California. Regardless of circumstance, if issue concerns a California citizen, the CCPA is applicable. [https://oag.ca.gov/privacy/ccpa [3]]
+
+==== ISO/IEC 27001 ====
+An international standard on how to manage information security. It details requirements for establishing, implementing, maintaining and continually improving an information security management system (ISMS) – the aim of which is to help organizations make the information assets they hold more secure. [https://www.iso.org/news/2013/08/Ref1767.html [4]]
+
+== Sector Specific Data Protection in the US ==
+
+Though there is no overarching data protection legislation, there are an amalgamation of many different data protection laws at both the Federal and State levels that combine to help ensure the protection of personal information. Furthermore, there are many sector specific statutes that focus on collected data.
+
+==== Health Insurance Portability and Accountability Act (HIPPAA) ====
+Created primarily to modernize the flow of healthcare information, stipulate how personally identifiable information maintained by the healthcare and healthcare insurance industries should be protected from fraud and theft, and address limitations on healthcare insurance coverage. [https://www.hipaaguide.net/hipaa-for-dummies/ [5]]
+
+==== Gramm–Leach–Bliley Act (GLBA) ====
+Financial institutions must provide their clients a privacy notice that explains what information the company gathers about the client, where this information is shared, and how the company safeguards that information. This privacy notice must be given to the client prior to entering into an agreement to do business. [https://www.ftc.gov/tips-advice/business-center/privacy-and-security/gramm-leach-bliley-act [6]]
+
+==== Children's Online Privacy Protection Act (COPPA) ====
+Applies to the online collection of personal information by persons or entities under U.S. jurisdiction about children under 13 years of age including children outside the U.S., if the company is U.S.-based. [https://www.ftc.gov/tips-advice/business-center/guidance/complying-coppa-frequently-asked-questions-0 [7]]
+
+== Principles of Responsible Data Collection and Processing ==
+
+As a result of this legislation there are general principles that have arisen as a framework for data protection best practices.
+
+* '''Transparency''' - Businesses are generally encouraged to provide clear and standardized privacy information allowing better comprehension of company policies. [https://www.ftc.gov/system/files/documents/federal_register_notices/2018/05/p072104_-_data_breach_routine_use_sorn_-_pub_frn.pdf [1]][https://iclg.com/practice-areas/data-protection-laws-and-regulations/usa#:~:text=There%20is%20no%20single%20principal,Code%20%C2%A7%2041%20et%20seq.) [8]]
+
+* '''Purpose Limitation''' - The FTC recommends privacy-by-design practices that include limiting data collection which consistent with the context of a particular transaction. [https://www.ftc.gov/system/files/documents/federal_register_notices/2018/05/p072104_-_data_breach_routine_use_sorn_-_pub_frn.pdf [1]][https://iclg.com/practice-areas/data-protection-laws-and-regulations/usa#:~:text=There%20is%20no%20single%20principal,Code%20%C2%A7%2041%20et%20seq.) [8]]
+
+
+* '''Retention''' -  The FTC recommends privacy-by-design practices that implement reasonable restrictions on the retention of data, including disposal once the data has outlived the legitimate purpose for which it was collected. [https://www.ftc.gov/system/files/documents/federal_register_notices/2018/05/p072104_-_data_breach_routine_use_sorn_-_pub_frn.pdf [1]][https://iclg.com/practice-areas/data-protection-laws-and-regulations/usa#:~:text=There%20is%20no%20single%20principal,Code%20%C2%A7%2041%20et%20seq.) [8]]
+
+
+* '''Privacy By Design''' - A methodology espousing the need for anticipating preventative data measures. Data privacy should be considered at the beginning of security planning, not after. [https://www.varonis.com/blog/privacy-design-cheat-sheet/ [9]]
+
+== Citations ==
+
