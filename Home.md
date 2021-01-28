@@ -11,8 +11,7 @@ However, this increased usage also entails risks. Data can be collected by marke
 
 The following will detail the history of online data and factors in storage, breaches, and recourse in protecting your online information.
 
-https://www.statista.com/statistics/617136/digital-population-worldwide/
-
-https://www.mentalfloss.com/article/84790/11-ways-your-online-data-being-used-right-now
+https://www.statista.com/statistics/617136/digital-population-worldwide/ <br>
+https://www.mentalfloss.com/article/84790/11-ways-your-online-data-being-used-right-now <br>
 
 [Table of Contents](https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/Table-of-Contents)
