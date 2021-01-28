@@ -1,6 +1,6 @@
 = Data Protection Laws and Mitigating Impacts of Data Breaches =
 
-'''Denny Youngren'''
+'''By: Denny Youngren'''
 
 In this era of unprecedented data economy and cybersecurity threat, it’s helpful to understand the legislation in place to protect you from unlawful processing of your private information. Understanding personal rights and legal recourses can help lessen the impact of potential data breaches and insulate against future occurrences.
 
