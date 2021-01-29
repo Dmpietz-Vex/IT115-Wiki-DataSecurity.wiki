@@ -46,5 +46,3 @@ As a result of this legislation there are general principles that have arisen as
 * '''Privacy By Design''' - A methodology espousing the need for anticipating preventative data measures. Data privacy should be considered at the beginning of security planning, not after. [https://www.varonis.com/blog/privacy-design-cheat-sheet/ [9]]
 
 [https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/0.-Table-of-Contents Table of Contents]
-
-[https://github.com/Dmpietz-Vex/IT115-Wiki-DataSecurity/wiki/7.-Resource-Links Resource Links]
